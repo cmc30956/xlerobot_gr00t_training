@@ -22,7 +22,6 @@ share/python-wheels/
 MANIFEST
 
 # build artifacts
-
 .eggs/
 .mypy_cache
 *.egg-info/
@@ -30,9 +29,7 @@ build/
 dist/
 pip-wheel-metadata/
 
-
 # dev tools
-
 .envrc
 .python-version
 .idea
@@ -43,33 +40,26 @@ pyrightconfig.json
 .ruff_cache/
 
 # jupyter notebooks
-
 .ipynb_checkpoints
 
-
 # miscellaneous
-
 .cache/
 doc/_build/
 *.swp
 .DS_Store
-
+Thumbs.db  # Windows缩略图
 
 # python
-
 *.pyc
 *.pyo
 __pycache__
 
-
 # testing and continuous integration
-
 .coverage
 .pytest_cache/
 .benchmarks
 
 # documentation build artifacts
-
 docs/build
 site/
 
@@ -90,7 +80,6 @@ hostfile
 *_dev.py
 *_dev.sh
 
-
 # Python
 __pycache__
 *.pyc
@@ -103,6 +92,10 @@ dist
 
 # Data
 !**/alpaca-data-conversation.json
+demo_data/*/           # 忽略所有子数据集
+!demo_data/README.md   # 保留说明文件（若有）
+tmp/
+output/
 
 # Editor
 .idea
@@ -118,7 +111,24 @@ playground/
 # Hydra 
 .hydra/
 
-# Data
-demo_data/gr00t-gr1-apple-to-shelf/
-tmp/
-output/
+# 训练相关输出
+xlerobot-checkpoints/
+tensorboard/
+runs/
+
+# 模型权重
+*.bin
+*.pth
+*.ckpt
+*.pt
+models/
+
+# 虚拟环境补充
+anaconda3/
+envs/
+*.conda
+env/
+
+# 临时文件
+temp/
+*.tmp

@@ -1,0 +1,96 @@
+{
+    "state": {
+        "left_arm": {
+            "start": 0,
+            "end": 5,
+            "rotation_type": "euler_angles_rpy",
+            "original_key": "observation.state",
+            "dtype": "float64"
+        },
+        "left_gripper": {
+            "start": 5,
+            "end": 6,
+            "range": [0, 100],
+            "original_key": "observation.state",
+            "dtype": "float64"
+        },
+        "right_arm": {
+            "start": 6,
+            "end": 11,
+            "rotation_type": "euler_angles_rpy",
+            "original_key": "observation.state",
+            "dtype": "float64"
+        },
+        "right_gripper": {
+            "start": 11,
+            "end": 12,
+            "range": [0, 100],
+            "original_key": "observation.state",
+            "dtype": "float64"
+        },
+        "head_motors": {
+            "start": 12,
+            "end": 14,
+            "rotation_type": "euler_angles_rpy",
+            "original_key": "observation.state",
+            "dtype": "float64"
+        },
+        "base_vel": {
+            "start": 14,
+            "end": 17,
+            "original_key": "observation.state",
+            "dtype": "float64"
+        }
+    },
+    "action": {
+        "left_arm": {
+            "start": 0,
+            "end": 5,
+            "rotation_type": "euler_angles_rpy",
+            "original_key": "action",
+            "dtype": "float64"
+        },
+        "left_gripper": {
+            "start": 5,
+            "end": 6,
+            "range": [0, 100],
+            "original_key": "action",
+            "dtype": "float64"
+        },
+        "right_arm": {
+            "start": 6,
+            "end": 11,
+            "rotation_type": "euler_angles_rpy",
+            "original_key": "action",
+            "dtype": "float64"
+        },
+        "right_gripper": {
+            "start": 11,
+            "end": 12,
+            "range": [0, 100],
+            "original_key": "action",
+            "dtype": "float64"
+        },
+        "head_motors": {
+            "start": 12,
+            "end": 14,
+            "rotation_type": "euler_angles_rpy",
+            "original_key": "action",
+            "dtype": "float64"
+        },
+        "base_vel": {
+            "start": 14,
+            "end": 17,
+            "original_key": "action",
+            "dtype": "float64"
+        }
+    },
+    "video": {
+        "left_arm_wrist": { "original_key": "observation.images.left_arm_wrist" },
+        "right_arm_wrist": { "original_key": "observation.images.right_arm_wrist" },
+        "head": { "original_key": "observation.images.head" }
+    },
+    "annotation": {
+        "human.task_description": { "original_key": "task_index" }
+    }
+}
